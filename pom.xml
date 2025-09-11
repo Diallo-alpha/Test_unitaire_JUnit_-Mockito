@@ -5,6 +5,8 @@
 	<groupId>com.openclassrooms.testing</groupId>
 	<artifactId>calculator</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
+	<name>Calculator</name>
+	<description>Projet pour effectuer les tests avec JUnit 5</description>
 	<properties>
 		<dep.junit.version>5.5.2</dep.junit.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

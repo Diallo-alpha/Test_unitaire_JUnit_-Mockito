@@ -9,6 +9,9 @@ public class SolutionFormatterImpl implements SolutionFormatter {
 
 	@Override
 	public String format(int solution) {
-		return String.format(Locale.FRENCH, "%,d", solution);
+		String formatted = String.format(Locale.FRENCH, "%,d", solution);
+		// Java Locale.FRENCH peut produire un espace insécable étroit (\u202F).
+		// Les tests attendent un espace insécable normal (\u00A0). On remplace donc.
+		return formatted.replace('\u202F', '\u00A0');
 	}
 }
